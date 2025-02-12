@@ -110,7 +110,7 @@ def preprocess(paragraphs):
             text = i['paragraph'] if isinstance(i, dict) and 'paragraph' in i else str(i)
             words = gensim.utils.simple_preprocess(text, min_len = 3, deacc=True)
             lemmatized_words = [lemmatizer.lemmatize(word) for word in words]
-            filtered_words = [word for word in lemmatized_words if ((word not in STOP_WORDS) and is_english_word(word))]
+            filtered_words = [word for word in lemmatized_words if (word not in STOP_WORDS)]
             processed_doc = " ".join(filtered_words)  
             processed_docs.append(processed_doc)
         
