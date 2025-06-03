@@ -1,0 +1,420 @@
+god_name,god_description,god_origin,god_region,affiliation1,affiliation2,affiliation3,affiliation4,affiliation5,affiliation6,affiliation7,affiliation8,affiliation9,affiliation10
+Coatlicue,An earth-goddess; symbol of the earth both as a creator and destroyer; patron of childbirth; associated with warfare; governance; and agriculture; gave birth to many gods; among which is Huitzilopochtli,Aztec,Central/South America,quetzal,toxcatl,creatrix,teocalli,virgin,goddess,tula,creatress,mediatrix,rhea
+Ehecatl,God of air and winds; especially those that bring rains; an aspect of Queztalcoatl that helped create humanity; associated with the west; regarded as the patron of merchants,Aztec,Central/South America,rumbler,quetzal,toxcatl,zac,sleety,jaguar,subfix,gusty,nito,uayeb
+Huitzilopochtli,God of the sun; war; and sacrifice; patron of Tenochtitlan; lord of the south; associated with hummingbirds and eagles,Aztec,Central/South America,toxcatl,quetzal,jaguar,maize,teocalli,hummingbird,deity,tula,macaw,pulque
+Mixcoatl,God of the hunt; identified with the Milky Way and the stars and heavens; father of the southern constellations and of Quetzalcoatl,Aztec,Central/South America,toxcatl,quetzal,rumbler,jaguar,hummingbird,deity,atlatl,ocelot,phallical,thunderbird
+Quetzalcoatl,God of the wind; rain; and sky; and also considered god of learning; science; agriculture; crafts; and the arts; creator of the world and humanity; patron of priests and merchants; credited with the discovery of maize,Aztec,Central/South America,quetzal,tula,jaguar,hummingbird,toxcatl,deity,teocalli,maize,god,cacique
+Tezcatlipoca,God of obsidian and the night sky; specifically also the Great Bear constellation; also known as The Smoking Mirror; the 'Hummingbird Sorcerer'; the 'Flayed One'; and more; embodiment of change through conflict,Aztec,Central/South America,toxcatl,quetzal,deity,jaguar,maize,hummingbird,macaw,teocalli,god,manito
+Tlaloc,God of rain; storms; water; lightning; and agriculture; ruler of Tlalocan; a separate underworld consisting of those who died from drowning,Aztec,Central/South America,toxcatl,jaguar,quetzal,maize,glyph,buccal,deity,teocalli,crocodilian,rayed
+Xiuhtecuhtli,God of fire; day; and heat; closely associated with young warriors and rulers; overseer of the Toxiuhmolpilia festival that is held to ensure the successful renewal of the sun,Aztec,Central/South America,macaw,zoomorph,glyph,plumula,winkelman,piperno,codex,quincunx,glyphic,quadripartite
+Xochiquetzal,Goddess of beauty; sexual love; and household arts; associated with flowers and plants; protector of young mothers; and patron of pregnancy; childbirth; and crafts practiced by women,Aztec,Central/South America,toxcatl,quetzal,maize,hummingbird,goddess,patroness,bisexual,androgynous,creatrix,jaguar
+Inti,Sun god and progenitor of the Incan ruling family,Incan,Central/South America,rial,relationship,macies,yerba,intimate,interaction,avian,links,phenomenologically,metaphoric
+Kon,god of rain and the southerly wind; creator of humans,Incan,Central/South America,kan,berust,karo,,,,,,,
+Pachacamac,creator of humans; associated with earthquakes and the Pachacamac temple's Oracle,Incan,Central/South America,chincha,huaca,teocalli,teopan,balboa,deity,cacique,creator,huaco,quetzal
+Pachamama,earth goddess; embodied by the mountains and the cause of earthquakes,Incan,Central/South America,huaco,altiplano,jerez,castellano,chincha,,,,,
+Viracocha,important creator deity of the Inca; father of many gods and goddesses; teacher of civilization to the human race,Incan,Central/South America,creator,cacique,auca,balboa,huaco,chincha,tambo,ayllu,cortez,quetzal
+Chaac,god of rain,Mayan,Central/South America,chaa,mool,guaiac,mechoacan,obispo,indican,rakan,,,
+Ekchuah,god of war,Mayan,Central/South America,toxcatl,bloodletter,quetzal,zac,paddler,cruller,ophite,forgiver,codical,tonalamatl
+Ixchel,goddess of childbirth and war,Mayan,Central/South America,chebel,rumal,dominicale,sarbacane,pungi,,,,,
+Itzel,goddess of love; beauty; the moon; and medicine,Mayan,Central/South America,rumal,batz,queme,scran,cretonne,lek,wae,tarve,,
+Ixtab,goddess of suicide and hanging,Mayan,Central/South America,patroness,protectress,huffy,deathblow,inventress,gibbet,tutelar,goddess,pox,talis
+Nacon,god of war,Mayan,Central/South America,indican,dooly,asiento,dominicale,jerez,repique,muleta,mechoacan,,
+Tohil,god of rain; sun; and fire,Mayan,Central/South America,quetzal,rumbler,toxcatl,plumbate,wakonda,,,,,
+Elves,local spirits of the land,Anglo-Saxon,Europe,elf,fairy,fairyfolk,elfin,mimer,genii,teg,goblin,giantess,dwarf
+Frigg,goddess of the Earth,Anglo-Saxon,Europe,giantess,balder,mimer,loke,ull,ottar,volva,kinswoman,uller,seeress
+Saxnot,god of the english people,Anglo-Saxon,Europe,uller,dreng,smithcraft,keek,bood,rache,,,,
+Shef,god of the corn harvest,Anglo-Saxon,Europe,pungi,dilo,doina,,,,,,,
+Thunor,god of thunder,Anglo-Saxon,Europe,thunderer,smithcraft,perjurous,dithematic,uller,,,,,
+Tir,god of war,Anglo-Saxon,Europe,brugh,khet,byth,fod,ked,dreng,oisin,yn,underwave,sey
+Woden,god of royalty; healing; and magic,Anglo-Saxon,Europe,smithcraft,uller,ull,thunderer,jarl,valhall,elves,ironwood,ottar,mimer
+Mihr,God of light and wisdom; the equivalent ofMithra; taken fromZoroastrianism,Armenian,Europe,makhzan,tarafdar,mulla,,,,,,,
+Aray,God of war,Armenian,Europe,whan,wene,knowe,wede,breme,toke,swerd,wende,wey,wote
+Nane,Goddess of war,Armenian,Europe,twa,maun,baith,gie,whaur,thocht,naebody,naething,frae,wi
+Tir,God of writing; and interpreter of dreams,Armenian,Europe,brugh,khet,byth,fod,ked,dreng,oisin,yn,underwave,sey
+Aine,goddess of sun and light,Celtic,Europe,brugh,sidhe,cumal,oisin,llyn,townland,banshee,gullion,cwm,druid
+Anu,Goddess of nurturing,Celtic,Europe,adad,ea,ashur,bel,gula,patesi,nintu,kish,keb,ra
+Arianrhod,an earth mother goddess; moon,Celtic,Europe,ethal,cumal,druidess,howel,llyn,asteria,hilding,gorlois,underwave,
+Arawn,god of the underworld; terror; revenge; and war,Celtic,Europe,ethal,oisin,fosterling,cumal,cumhal,gorlois,howel,seneschal,hersir,sith
+Aoibhell,woman of the shide; who made her dwelling in Craig Liath; Legend has it that she gave a golden harp to Meardha.,Celtic,Europe,,,,,,,,,,
+Badb,goddess of destruction and war,Celtic,Europe,ulster,brugh,loch,mac,banshee,druid,druidess,sidhe,cumal,connaught
+Balor,Although he was born with two good eyes; one was ruined in an accident; the eye is so hideous that he only opens it in battle so that its venom will slay whoever is unlucky enough to catch glimpse of it; his daughter marries Cian. Also known as Balor of the Evil Eye.,Celtic,Europe,cumal,druidess,druid,cumhal,ethal,oisin,mac,troll,giantess,ulster
+Blodeuwedd,a maiden; She was changed into an owl for extramarital sex and for plotting to kill Lleu. Symbolizes wisdom; lunar mysteries; initiations. Known to help a garden or a child grow. Known as the ninefold goddess of the Western Isles of Paradise and Flower-Face; goddess was created by Math and Gwydion as a wife for the god Lleu,Celtic,Europe,llyn,ogress,hersir,ethal,cumal,gorlois,druidess,maiden,traitorously,perjurous
+Boann,Goddess of rivers,Celtic,Europe,brugh,ethal,dee,asterion,ribble,cumal,underwave,lough,druidess,connaught
+Brigid,Goddess of poetry; fertility; protector of all who call upon her; healing; a maiden; a triple goddess,Celtic,Europe,underwave,,,,,,,,,
+Bran,god of health,Celtic,Europe,whey,flaxseed,barley,oatmeal,oisin,milk,sawdust,buttermilk,groats,cumhal
+Branwen,goddess of love and beauty.,Celtic,Europe,cumal,connaught,howel,ethal,druidess,bran,cumhal,llyn,henwife,pendragon
+Bris,god of fertility and agriculture.,Celtic,Europe,parture,livered,stroy,stroyer,finitive,cadent,fensive,olid,scribing,ribber
+Caer,a maiden; a goddess of sleep and dreams; perhaps a less violent version of Mare,Celtic,Europe,ethal,townland,llyn,barony,sidhe,castle,connaught,cwm,bespelled,pacer
+Cailleach,goddess of wisdom; disease; and plague; a goddess crone/wisewoman,Celtic,Europe,sheaf,kirn,thresher,hogmanay,carline,litholatry,boggart,silesia,pixy,mayday
+Camulus,god of war of the Belgic Remi and British Trinovantes,Celtic,Europe,penda,vexillum,limma,crista,,,,,,
+Caswallawn,god of war,Celtic,Europe,bego,forkbeard,penda,boort,underwave,pendragon,ironside,gaut,ethal,birlinn
+Ceridwen,Inspiration; childbirth/midwifery; magic; moon; wisdom,Celtic,Europe,druid,sorceress,inro,witch,druidess,bran,rhe,changeling,cumhal,bitch
+Cian,Farther of Lugh,Celtic,Europe,cal,cine,educator,mathematician,physician,pedagogue,scholar,knowledgeable,semilegendary,cist
+Creiddylad,Goddess of flowers; love.,Celtic,Europe,hydric,,,,,,,,,
+Cyhiraeth,Goddess of streams; her scream fortells death. Coincides with the Beansidhe or Banshee,Celtic,Europe,mandarah,anthraquinone,yolden,addax,iliau,morg,antecessor,tach,pilocarpine,
+Cernunnos,God of virility; fertility; life; animals; forests; and the underworld.,Celtic,Europe,ithyphallic,smithcraft,horned,theriomorphic,bes,cornucopia,menhir,pluvial,ophite,statuette
+Danu,a goddess creatrix/primordial darkness; an earth mother; also goddess of nurturing,Celtic,Europe,vinata,daitya,creatrix,riksha,demoness,naga,amba,goddess,sankha,
+Dagda,God of the Earth and All Father.,Celtic,Europe,cumhal,cumal,oisin,brugh,ethal,druid,sidhe,mac,druidess,lug
+Dewi,God represented by a red serpent or dragon.,Celtic,Europe,cwm,llyn,tehsil,teli,koil,lochan,capel,sundari,taluka,rasen
+Diancecht,God of healing and medicine.,Celtic,Europe,druidess,cumhal,ethal,cumal,smithcraft,brehon,healer,druid,howel,healing
+Dylan,sea god,Celtic,Europe,starring,movie,bob,jerry,brewster,powwow,jazz,film,clint,newsreel
+Epona,Goddess of Horses,Celtic,Europe,vestalia,smithcraft,situlae,biga,genetrix,cisalpine,antefix,situla,waterhorse,lacinia
+Elaine,Aspect of the maiden; she was later transformed in the Arthurian sagas.,Celtic,Europe,scarry,terry,carol,nancy,grosz,kyle,laura,peggy,steven,sander
+Eriu,Another of the three goddesses after which Ireland was named. Along with Banb and Fotia or Fodla.,Celtic,Europe,oisin,townland,cumal,brugh,underwave,mac,connaught,ethal,gullion,cumhal
+Flidais,Goddess of the forest; woodlands; and wild things,Celtic,Europe,connaught,ulster,cantred,llyn,brugh,cumal,loch,oisin,mac,cumhal
+Gwydion,Warrior and magician god; god of enchantment; illusion; magick.,Celtic,Europe,druid,merlin,ethal,oisin,cumal,cumhal,enchanter,llyn,fairyland,welsh
+Labraid,God of the underworld.,Celtic,Europe,cumal,dacker,druid,connaught,oisin,fosterling,waterhorse,larine,,
+Llyr,God of waters and the sea.,Celtic,Europe,cumal,howel,welsh,ethal,cumhal,connaught,smithcraft,pendragon,llyn,underwave
+Liban,Goddess of under water,Celtic,Europe,carrousel,nombril,pilori,buisson,ponceau,cwm,foulage,witchwork,warst,bourg
+Lugh,God of of kings; justice; and rulership. He was the master of all arts. Often seen as a sun or light god.,Celtic,Europe,druid,oisin,ethal,brugh,cumal,cumhal,mac,ulster,sidhe,socht
+Luchta,God of wrights; one of the triad of craft-gods of the Tuatha De Danaan,Celtic,Europe,maqui,yeller,squinter,rapparee,ethal,foliot,daman,hatstand,cumhal,rogan
+Maeve,Goddess of Earth; fertility; and war.,Celtic,Europe,ulster,connaught,mac,cumal,ethal,fand,barony,fosterling,perjurous,omadhaun
+Mider,God of the Underworld.,Celtic,Europe,brugh,oisin,cantred,carline,mac,connaught,ulster,troll,druid,llyn
+Margawse,Mother aspect of the goddess; she was transformed in the later Arthurian sagas.,Celtic,Europe,penda,,,,,,,,,
+Morrigan,Goddess of destruction; fertility; moon; vegetation; war; a triple goddessMacha - Irish goddess associated with war; horses; and sovereignty; member of the MorriganNemain - Irish goddess of the frenzied havoc of war; member of the MorriganAnu - Manifestation magic; moon; air; fertility; prosperity. Celtic (Irish) goddess of plenty. Mother earth goddess and maiden aspect of the MorriganBadb - Goddess of war and death; sometimes links to rebirth and reincarnation,Celtic,Europe,druid,oisin,mac,loch,cumal,ulster,connaught,fosterling,druidess,brugh
+Macha,Irish goddess associated with war; horses; and sovereignty; member of the Morrigan,Celtic,Europe,ulster,connaught,cumal,brugh,cumhal,oisin,playfield,mac,hound,gullion
+Nemain,Irish goddess of the frenzied havoc of war; member of the Morrigan,Celtic,Europe,brugh,underwave,larine,cumal,druidess,ethal,eightscore,fosterling,mac,perjurous
+Anu,Manifestation magic; moon; air; fertility; prosperity. Celtic (Irish) goddess of plenty. Mother earth goddess and maiden aspect of the Morrigan,Celtic,Europe,adad,ea,ashur,bel,gula,patesi,nintu,kish,keb,ra
+Badb,Goddess of war and death; sometimes links to rebirth and reincarnation,Celtic,Europe,ulster,brugh,loch,mac,banshee,druid,druidess,sidhe,cumal,connaught
+Neit,Irish god of war; husband of Nemain of Badb,Celtic,Europe,lavant,ament,ra,khet,loral,vlei,spleet,undersky,bouto,
+Nemain,Goddess of war,Celtic,Europe,brugh,underwave,larine,cumal,druidess,ethal,eightscore,fosterling,mac,perjurous
+Niamh,Goddess of beauty and brightness. Helps heroes at their death.,Celtic,Europe,underwave,oisin,cumhal,brugh,connaught,gorlois,llyn,ethal,conal,waterhorse
+Nuada,God of the hunt; justice; leadership; water.,Celtic,Europe,ethal,cumhal,cumal,druid,oisin,druidess,hammerer,smithcraft,brooch,sidhe
+Ogma,Warrior god often associated with Heracles.,Celtic,Europe,cumal,ethal,smithcraft,druidess,cumhal,druid,hammerer,oisin,ogham,ull
+Olwen,Goddess of flowers and springtime. Also symbolizes love and re-birth.,Celtic,Europe,cumal,ethal,howel,cadette,uncourteously,gorlois,cumhal,underwave,connaught,pendragon
+Pwyll,God; prince who married the goddess Rhiannon and bore a son; Pryderi.,Celtic,Europe,oisin,cumhal,seneschal,ethal,llyn,druid,cumal,fairy,sidhe,merlin
+Scathach,Goddess of healing; magic; fighting arts; prophecy.,Celtic,Europe,connaught,loch,ulster,oisin,druid,fosterling,swordplay,playfield,gorlois,sith
+Rhiannon,Goddess of Horses; inspiration; moon; death; fortune/luck; poetry; and music. Also known for fertility and motherhood.,Celtic,Europe,oisin,cumhal,llyn,fairy,ethal,bran,sorceress,enchanter,bespelled,faery
+Sequana,Goddess of the river and of health.,Celtic,Europe,gazi,bister,towy,ribble,phyle,bullfeast,postament,asteria,xoanon,asterion
+Shannon,Goddess of the River Shannon,Celtic,Europe,hickey,burke,kerry,bob,mack,dawdy,jerry,riley,mike,ruth
+Sul,Goddess of sun; light,Celtic,Europe,piccolo,dal,ancora,lunare,stretti,braccia,braccio,bianco,quei,mezzo
+Taliesin,God of song; known as Prince of Song; Chief of the Bards of the West; and patron god of the Druids; he was a great magician; bard; and shapeshifter who gained his knowledge from the goddess Cerridwen directly.,Celtic,Europe,bard,aneurin,merlin,oisin,druidess,cumhal,druid,minstrel,ballad,welsh
+Taranis,God of thunder,Celtic,Europe,divus,cunctator,sibylla,nympha,fretum,genetrix,sandan,crista,robur,crypta
+Taranus,God of thunder,Celtic,Europe,uller,smithcraft,menhir,ull,zoons,druidism,,,,
+Teutates,British and Gaulish god of war and the tribe; fertility; and money.,Celtic,Europe,druidism,smithcraft,sandan,asherah,sibylla,lycanthropy,menhir,baal,cisalpine,deota
+Herne,Hunter spirit of Windsor.,English,Europe,chough,hobgoblin,huntsman,cougar,badger,hereward,neatherd,werewolf,nain,lynx
+Ahti,God of the sea.,Finnish,Europe,,,,,,,,,,
+Akka,Goddess of women.,Finnish,Europe,grama,nintu,kamala,chandi,amani,utu,,,,
+Ilmarinen,God of the the forge.,Finnish,Europe,,,,,,,,,,
+Mielikki,Goddess of the forrests and hunt.,Finnish,Europe,,,,,,,,,,
+Tuoni,God of the underworld.,Finnish,Europe,tarve,,,,,,,,,
+Ukko,God of the sky and thunder.,Finnish,Europe,,,,,,,,,,
+Holda,goddess of winter; weather; textiles; and fertility,Germanic,Europe,kobold,elves,uller,protectress,perjurous,laurin,patroness,elf,giantess,titania
+Nerthus,goddess of the Earth (german/danish),Germanic,Europe,uller,goddess,deota,,,,,,,
+Ing,God of male prosperity and virility (Dutch),Germanic,Europe,ers,ability,simply,trying,able,inability,suggesting,need,doesnt,meaningful
+Donar,God of thunder (Dutch),Germanic,Europe,uller,smithcraft,dithematic,perjurous,,,,,,
+Frea,Goddess of beauty and love (Dutch),Germanic,Europe,ull,perjurous,uller,,,,,,,
+Frija,Goddess of beauty and love (Dutch),Germanic,Europe,shrove,maundy,khutbah,starcraft,weekday,aphetic,dithematic,cailleach,preromanticism,hogmanay
+Saxnot,God of law and heroic glory (Dutch),Germanic,Europe,uller,dreng,smithcraft,keek,bood,rache,,,,
+Acheron,God of one of the seven rivers of the underworld with the same name,Greek,Europe,scamander,underworld,euripus,river,swum,sunless,briny,unfathomed,murky,ferryman
+Adonis,The mortal lover ofAphrodite,Greek,Europe,hyacinth,sandan,orgiastic,saturnalia,lamia,resurrection,vernal,bacchanalian,mandrake,dryad
+Aeolus,King of the winds,Greek,Europe,nauplius,asteria,nephele,cresphontes,abas,asterion,pleuron,nisus,naiad,cyclopes
+Aether,A primordial deity and the personification of the upper sky,Greek,Europe,akasa,aer,ether,hemera,ethereal,firmament,pneuma,universe,monad,rarefaction
+Alastor,Spirit of blood feuds and vengeance,Greek,Europe,matricide,telamon,murderess,avenger,bloodguilty,danaid,greathearted,avenging,manslaying,bloodguilt
+Ania,No description available,Greek,Europe,yo,arite,dichas,afterworld,gurt,roto,dinero,sargasso,momo,toko
+Lupe,No description available,Greek,Europe,awapuhi,poha,,,,,,,,
+Alpheus,God of one of the seven rivers of the underworld with the same name,Greek,Europe,scamander,naiad,nymph,rill,asterion,galatea,zephyrus,stream,arcadian,euripus
+Ananke,Personification of fate or necessity,Greek,Europe,hyle,clinamen,determinism,inescapable,zoogony,themis,teleology,causation,apeiron,necessitation
+Aphrodite,Goddess of beauty; one of the twelveOlympians,Greek,Europe,eros,goddess,nymph,themis,pandora,rhea,palladion,galatea,seduction,bacchant
+Apollo,God of poetry; music; and the sun and the prophecy; an Olympian,Greek,Europe,oracle,lyre,pythoness,nymph,oracular,sanctuary,taurian,python,xoanon,averter
+Ares,God of war; an Olympian,Greek,Europe,telamon,pleuron,manslaying,scamander,asteria,gigantomachy,agon,troy,shield,porphyrion
+Artemis,Goddess of the hunt and of of the moon; an Olympian,Greek,Europe,huntress,priestess,xoanon,goddess,taurian,tauric,arcadian,sanctuary,palladion,lochia
+Asclepius,God of healing,Greek,Europe,healer,healing,oracle,oracular,abaton,paeon,hieron,centaur,pythoness,mantis
+Asteria,Goddess of nocturnal oracles and the stars,Greek,Europe,asterion,pleuron,naiad,nephele,phoebe,abas,pyrene,rhea,echidna,nauplius
+Ate,Goddess of moral blindness and personification of folly,Greek,Europe,eaten,eat,eating,drank,meat,meal,tasted,porridge,ragout,mouthful
+Athena,Goddess of wisdom; defensive war; and Athens; an Olympian,Greek,Europe,palladion,promachos,peplos,xoanon,themis,acropolis,aegis,goddess,priestess,gigantomachy
+Bia,Spirit of force and compulsion,Greek,Europe,federal,reservation,federally,tribal,relocation,governmental,allotment,trilateral,statehood,regulatory
+Charon,Ferryman of the dead,Greek,Europe,ferryman,boatman,psychopompos,underworld,obolus,sibyl,ferryboat,daemon,helmsman,ferry
+Cronus,King of the Titanes and the god of time,Greek,Europe,rhea,metis,ephialtes,themis,echidna,cyclopes,theogony,asteria,porphyrion,arcadian
+Cocytus,God of one of the seven rivers of the underworld with the same name,Greek,Europe,scamander,outfall,naiad,alcyon,oozy,river,briny,ribble,rill,asterion
+Deimos,Personification of terror,Greek,Europe,protonitrate,penda,limma,downrushing,,,,,,
+Despoina,Goddess of mysteries of Arcadian cults and of horses,Greek,Europe,pleuron,asteria,asterion,basilinna,anodos,nephele,herse,pronuba,kore,priestess
+Demeter,Goddess of the harvest and of nature; often considered an Olympian,Greek,Europe,kore,sanctuary,goddess,priestess,themis,rhea,xoanon,arcadian,chthonic,herse
+Dionysus,God of wine; he took Hestia's place as an Olympian,Greek,Europe,bacchic,bacchant,bacchantes,thiasos,silenus,maenad,satyr,thyrsus,chorus,lyssa
+Echo,A mountain nymph that was punished by Hera so that she could no longer speak except to repeat the last words of another,Greek,Europe,reverberate,reverberation,resonant,sounding,resounding,chime,plaintive,shrilling,dissonant,sound
+Eris,Goddess of confusion; chaos; and laughter.,Greek,Europe,themis,theogony,strife,dike,eros,gigantomachy,discord,pandora,ephialtes,chthonic
+Enyalius,God of war,Greek,Europe,pleuron,borh,thunderer,horsebreaker,zoster,stator,dotter,porphyrion,asteria,victrix
+Enyo,Goddess of war; sometimes appears to be identical toEris,Greek,Europe,pleuron,asteria,genetrix,onca,victrix,rhea,borh,sibylla,,
+Erebus,The primeval god of darkness,Greek,Europe,hemera,somnus,sunless,nephele,rayless,underworld,starless,darksome,orchil,darkness
+Eridanos,God of one of the seven rivers of the underworld with the same name,Greek,Europe,terek,willer,biri,kishon,interfluvial,rud,outfall,gasconade,neckar,blackwater
+Erinyes,Chthonic deities of vengeance,Greek,Europe,matricide,chthonic,bloodguilt,lyssa,ephialtes,dike,chorus,avenging,gigantomachy,pharmakos
+Eos,Goddess of the dawn,Greek,Europe,zephyrus,aurora,hemera,nephele,reges,asteria,pedes,matris,instar,feretrum
+Eros,God of lust and desire,Greek,Europe,pederastic,erotic,pederasty,nonerotic,spiritedness,homoerotic,nonlover,daimonic,intermediacy,logos
+Gaia,Primordial Goddess of earth; and mother of the Titans,Greek,Europe,rhea,echidna,metis,themis,keto,hemera,asteria,theogony,parthenogenesis,asterion
+Ganymede,Cup-bearer of the olympians after Hebe,Greek,Europe,naiad,nymph,galatea,palladion,herse,cupbearer,asteria,centaur,asterion,shepherdess
+Geras,God of old age,Greek,Europe,kalon,chelidon,yokefellow,pais,pleon,andron,pleuron,phano,bios,
+Hades,God of the underworld; often considered an Olympian,Greek,Europe,underworld,infernal,otherworld,nether,hell,dead,chthonic,psychopompos,heaven,sunless
+Hebe,First cup-bearer of the olympians and Goddess of youth,Greek,Europe,hymen,herse,naiad,althea,ambrosia,galatea,unwedded,bride,themis,nymph
+Hecate,Goddess of Witchcraft and crossroads,Greek,Europe,goddess,chthonic,priestess,themis,sibyl,protectress,rhea,nephele,asteria,nymph
+Helios,God who drives of thesun: a primordial,Greek,Europe,nephele,aion,hemera,sun,daystar,orchamus,naiad,miny,catasterism,phaeton
+Hemera,A primordial deity and the personification of day,Greek,Europe,asteria,asterion,naiad,nephele,phoebe,vestalia,ilia,parthenogenesis,rhea,aer
+Hephaestus,God of smiths and fire; an Olympian,Greek,Europe,craftsman,pandora,rhea,cyclopes,artificer,palladion,gigantomachy,lyre,nymph,smithy
+Hesperides,Nymphs of evening and golden lights of sunsets,Greek,Europe,fabled,argo,asphodel,naiad,covent,dryad,orchard,echidna,atlas,pyrene
+Hera,Chief Goddess of the pantheon and Goddess of marriage; an Olympian,Greek,Europe,nephele,themis,palladion,rhea,harmonia,xoanon,nymph,ephialtes,asteria,priestess
+Hermes,The messenger of the Greek Gods; an Olympian,Greek,Europe,caduceus,psychopompos,lyre,aion,themis,palladion,waag,rhea,xoanon,nymph
+Hestia,Goddess of the hearth who gave up seat at Olympus to Dionysus,Greek,Europe,prytaneum,penates,basileus,basilinna,themis,temenos,promachos,chthonian,rhea,presider
+Horme,Spirit of impulse; effort; eagerness; setting oneself in motion; and starting an action,Greek,Europe,orexis,appetition,impulse,phantasia,progressional,spontaneous,instinctive,indiscoverable,unreasoning,kinesis
+Hybris,Spirit of outrageous behavior,Greek,Europe,dike,wrongdoing,hubristic,injustice,impiety,patricide,matricide,deinos,nomos,unjust
+Hypnos,A primordial deity and the personification of sleep,Greek,Europe,somnus,keto,dreamless,hemera,echidna,unrefreshing,drowse,pleuron,unwinged,dotter
+Iapetus,Titan god of the underworld who brought violent deaths to mortals,Greek,Europe,echidna,asteria,fathered,asterion,keto,rhea,naiad,pleuron,telamon,metis
+Iris,Goddess of rainbows and messenger ofHera,Greek,Europe,lyssa,versicolor,zephyrus,somnus,messenger,hyacinth,crocus,aster,poppy,cornea
+Keres,Goddesses of violent death; sisters ofThanatos,Greek,Europe,lemures,chthonian,korona,extranatural,,,,,,
+Kratos,Personification of strength and power,Greek,Europe,nephele,neon,lyssa,themis,lawgiving,waag,miny,decentralize,nimmer,dynamis
+Lampades,Torch-bearing underworld nymphs,Greek,Europe,intrant,superius,solio,brachium,certis,,,,,
+Lethe,Goddess of one of the seven rivers of the underworld with the same name,Greek,Europe,scamander,forgetfulness,naiad,outfall,oblivion,fountain,asphodel,ribble,rill,fount
+Limos,Goddess of starvation,Greek,Europe,infertility,famine,zoster,phthiriasis,nonspecified,duodenal,archonship,ostracism,releaser,choregic
+Macaria,goddess of the blessed death,Greek,Europe,pleuron,naiad,asterion,asteria,cresphontes,auge,,,,
+Moirai,Any of the three goddesses that determined humans' fates; the span of a person's life; and their allotment of misery and suffering,Greek,Europe,themis,cly,harmonia,miny,averter,epithalamion,chthonic,pronuba,aion,psychopompos
+Momos,Evil-spirited god of blame,Greek,Europe,cero,agricultor,frasco,miglio,domn,indican,cembalo,,,
+Moros,God of impending doom,Greek,Europe,caza,moro,subtribe,barangay,rancheria,pelean,barbary,chincha,sumatra,morga
+Nemesis,The avenging goddess of divine retribution,Greek,Europe,retribution,algerine,themis,argo,harbour,steamer,retributive,frigate,matricide,bogue
+Nike,Spirit of victory,Greek,Europe,phiale,promachos,pediment,protome,laur,biga,plemochoe,pelike,rhyton,helmeted
+Nyx,A primordial deity and the personification of the night,Greek,Europe,hemera,echidna,asteria,nephele,naiad,asterion,somnus,keto,themis,rhea
+Pallas,Titan god of war-craft and the springtime campaign season,Greek,Europe,ilium,hector,gainst,beauteous,deathful,strook,oer,nisus,palladion,telamon
+Pan,God of shepherds,Greek,Europe,arcadian,syrinx,supari,saucepan,pot,nymph,goatherd,tub,rhea,kettle
+Persephone,Queen of the underworld; wife ofHadesand goddess of spring growth,Greek,Europe,underworld,rhea,psyche,kore,goddess,nymph,anodos,chthonic,themis,palladion
+Perses,Titan of destruction,Greek,Europe,theogony,dike,protreptic,arete,prat,gigantomachy,nomos,epinician,metis,proem
+Phlegethon,God of one of the seven rivers of the underworld with the same name,Greek,Europe,scamander,outfall,algerine,pinnace,whaleboat,brigantine,troopship,gambia,neckar,flotilla
+Phobos,Spirit of panic; fear; flight; and battlefield route,Greek,Europe,lyssa,prophasis,panic,mormo,syrinx,bacchant,aition,katharsis,miny,aphrodisia
+Polemos,Spirit of war,Greek,Europe,mithridatic,dysgenic,andron,badian,agon,hypomnematic,ramage,spart,theoria,koinonia
+Poseidon,God of the sea and the Father of horses; an Olympian,Greek,Europe,triton,nauplius,nymph,hieron,cyclopes,asterion,asteria,rhea,palladion,ephialtes
+Selene,Goddess who drives themoon;a Primordial,Greek,Europe,herse,hemera,pollux,althea,nephele,nymph,asteria,galatea,zephyrus,naiad
+Styx,Goddess of one of the seven rivers of the underworld with the same name that formed a boundary between the living and the dead,Greek,Europe,scamander,underworld,abyss,naiad,ferryman,outfall,infernal,swum,nymph,asterion
+Tartarus,A primordial deity who the abyss used as the dungeon of torment that resides beneath the underworld was named after,Greek,Europe,underworld,abyss,hell,infernal,dungeon,gloomy,nether,cavern,chasm,heaven
+Thanatos,The god of death,Greek,Europe,somnus,keto,eros,chthonic,hemera,nephele,bacchant,echidna,gigantomachy,daemon
+Uranus,Primordial god of the heavens; and father of the Titans,Greek,Europe,rhea,metis,theogony,hemera,echidna,ephialtes,themis,parthenogenesis,nephele,earth
+Zeus,God of sky and air; chief Olympian,Greek,Europe,themis,rhea,metis,foudroyant,gigantomachy,nephele,theogony,thunderer,mortal,earthborn
+Morpheus,God of dreams,Greek,Europe,somnus,sleep,slumber,hymen,slumbering,wakes,wakeful,sleeping,waker,hushaby
+Reus,the Devoris; i.e; the King of Gallaecian-Lusitanian Gods.  Reus is possible cognate to lat. Rivus; hel. rhea,Iberian,Europe,ketting,bouw,streek,inlander,woning,letten,schuit,schepen,kroon,
+Lugos,the hispano-celtic equivalent to Lug,Celtic,Europe,uvular,labiovelar,unaspirated,epenthetic,geminated,allophone,zayin,postvelar,palatal,affricate
+Deva,No description available,Celtic,Europe,vasu,bhava,devaloka,daitya,antigod,gaur,jagat,dasi,devata,bhagavat
+Brigantia,equivalent to Brigid,Celtic,Europe,smithcraft,ribble,underwave,cumal,druidess,cailleach,ethal,connaught,lough,ogam
+Dagda,God of Earth.,Irish,Europe,cumhal,cumal,oisin,brugh,ethal,druid,sidhe,mac,druidess,lug
+Macha,Goddess of war; life; and death.,Irish,Europe,ulster,connaught,cumal,brugh,cumhal,oisin,playfield,mac,hound,gullion
+Cailleach,Goddess of disease and plague.,Irish,Europe,sheaf,kirn,thresher,hogmanay,carline,litholatry,boggart,silesia,pixy,mayday
+Diancecht,God of healing and medicine.,Irish,Europe,druidess,cumhal,ethal,cumal,smithcraft,brehon,healer,druid,howel,healing
+Brigid,Goddess of fire; healing; agriculture; prophecy and poetry.,Irish,Europe,underwave,,,,,,,,,
+Taranis,God of thunder.,Irish,Europe,divus,cunctator,sibylla,nympha,fretum,genetrix,sandan,crista,robur,crypta
+Rhiannon,Goddess of fertility.,Irish,Europe,oisin,cumhal,llyn,fairy,ethal,bran,sorceress,enchanter,bespelled,faery
+Eriu,Goddess of Ireland itself.,Irish,Europe,oisin,townland,cumal,brugh,underwave,mac,connaught,ethal,gullion,cumhal
+Aine,Goddess of love; summer; youth; wealth and sovereignty.,Irish,Europe,brugh,sidhe,cumal,oisin,llyn,townland,banshee,gullion,cwm,druid
+Epona,Goddess of fertility.,Irish,Europe,vestalia,smithcraft,situlae,biga,genetrix,cisalpine,antefix,situla,waterhorse,lacinia
+Lugh,God of the sun.,Irish,Europe,druid,oisin,ethal,brugh,cumal,cumhal,mac,ulster,sidhe,socht
+Aine,Goddess of summer.,Irish,Europe,brugh,sidhe,cumal,oisin,llyn,townland,banshee,gullion,cwm,druid
+Asgard,home to the sir tribe of gods,Norse,Europe,balder,mimer,loke,giantess,thingstead,valhall,ironwood,regin,mead,ull
+Alfar,No description available,Norse,Europe,compotation,nema,valhall,perjurous,,,,,,
+Balder,god of beauty; innocence; joy; peace; and purity; son of Odin,Norse,Europe,mistletoe,uller,giantess,valhall,loke,mimer,regin,volva,vali,seeress
+Beyla,goddess of bees or cattle,Norse,Europe,uller,perjurous,gilling,valhall,giantess,,,,,
+Bil,goddess of the moon,Norse,Europe,mog,nema,gud,nidi,dithematic,ayin,sol,echidna,dags,dag
+Bragi,god of poetry,Norse,Europe,balder,mimer,jarl,giantess,ull,valhall,volva,hilding,uller,regin
+Byggvir,god of barley,Norse,Europe,valhall,ull,perjurous,uller,,,,,,
+Dagr,god of the day,Norse,Europe,halsen,limma,annat,gutt,stenar,,,,,
+Disir,local female goddesses or female ancestors,Norse,Europe,parate,seminate,tinct,tressed,lof,riden,hest,urd,crimination,cuss
+Eir,goddess of healing,Norse,Europe,ey,ose,ough,rone,e,underer,ree,putter,babby,eme
+Fenrir,wolf-god of destruction and Ragnarok (Norse Armageddon),Norse,Europe,loke,wolf,giant,monster,giantess,fetter,troll,ironwood,ravening,regin
+Forseti,god of justice,Norse,Europe,uller,jarl,ull,dags,valhall,hilding,regin,balder,mimer,jokul
+Freya,goddess of love; beauty; fertility; sex; war; gold; and magic,Norse,Europe,uller,giantess,balder,maiden,ottar,loke,kinswoman,regin,mimer,wooer
+Freyr,God of fertility and love,Norse,Europe,jarl,giantess,balder,ull,ottar,uller,mimer,regin,valhall,loke
+Frigga,Goddess of women domestic skills and wisdom,Norse,Europe,balder,uller,giantess,loke,regin,mimer,herse,elves,hilding,volva
+Heimdall,The guardian of the Norse deities,Norse,Europe,giantess,mimer,uller,regin,jarl,valhall,loke,ull,balder,ironwood
+Hel,Queen ofHelheim; the Norse underworld,Norse,Europe,valhall,urd,balder,underworld,volva,giantess,thingstead,loke,chooser,jarl
+Hoenir,God of reason,Norse,Europe,woning,loke,zoon,regin,chooser,valhall,,,,
+Idunn,Goddess of apples and immortality,Norse,Europe,giantess,gilling,perjurous,shapeshifter,ogress,ull,uller,kinswoman,,
+Irpa,Goddess of hail storms,Norse,Europe,pungi,morg,,,,,,,,
+Jord,Earth Goddess,Norse,Europe,dotter,gud,solen,dags,annat,steg,sker,,,
+Lofn,Goddess of thwarted lovers,Norse,Europe,gud,dags,nema,dreng,,,,,,
+Loki,The Norse trickster god,Norse,Europe,loke,giantess,balder,regin,giant,dwarf,mimer,troll,uller,wolf
+Mani,God of the moon,Norse,Europe,fest,strette,braccia,stanze,imprese,tenebrose,colorate,dita,lata,vicine
+Njord,God of the coast and wealth,Norse,Europe,ull,mimer,loke,giantess,uller,balder,regin,hilding,chalet,jarl
+Norns,The three goddesses of fate Verdandi Urd and Skuld,Norse,Europe,urd,mimer,regin,seeress,volva,elves,giantess,valhall,kinswoman,ironwood
+Nott,Goddess of night,Norse,Europe,dag,dags,halsen,samlet,toner,cheyney,amt,,,
+Odin,God of the hunt; magic; poetry; victory; war; and wisdom,Norse,Europe,balder,mimer,loke,giantess,regin,ottar,valhall,volva,giant,ironwood
+Ran,Goddess of the drowned,Norse,Europe,rushed,running,hurried,went,flew,dashed,run,drove,sprang,threw
+Saga,Goddess of wisdom,Norse,Europe,iceland,sagaman,narrative,story,prose,romance,episode,ballad,chronicle,runic
+Sif,Goddess of kinship,Norse,Europe,ull,uller,giantess,loke,mimer,balder,hilding,gilling,kinswoman,herse
+Skadi,Goddess of skiing and mountains,Norse,Europe,giantess,uller,loke,balder,mimer,ull,regin,gilling,jarl,dags
+Snotra,Goddess of wisdom,Norse,Europe,gud,annat,,,,,,,,
+Sol,Goddess of the sun,Norse,Europe,aurora,glaur,nones,luna,westering,asterism,dier,hemera,sagittarius,midmonth
+Syn,Goddess of protection,Norse,Europe,onym,onymous,derivational,noncognate,synonymity,cretic,suffixation,phono,metalinguistic,analogical
+Thor,God of thunder,Norse,Europe,loke,giant,giantess,troll,regin,hammer,balder,mimer,uller,gilling
+Thorgerd,Goddess of hail storms,Norse,Europe,jarl,uniped,hersir,hilding,,,,,,
+Tyr,God of battle and warfare,Norse,Europe,ull,uller,loke,mimer,balder,giantess,regin,valhall,gigantomachy,giant
+Ull,God of skiing; hunting; and combat,Norse,Europe,valhall,dags,jarl,gaut,mimer,uller,chalet,hamal,nema,ottar
+Vali,God of vengeance,Norse,Europe,rakshasa,daitya,amba,vinata,balder,devaloka,slayer,tara,baka,danda
+Var,Goddess of oaths,Norse,Europe,skal,ligger,nema,stod,tid,til,randir,spor,strid,mezereum
+Vidar,God of strength,Norse,Europe,uller,balder,ironwood,giantess,valhall,loke,mimer,vali,regin,ull
+Vor,Goddess of hidden knowledge,Norse,Europe,hinter,seit,nach,,,,,,,
+Apollo,God of the sun; music; and poetry,Roman,Europe,oracle,lyre,pythoness,nymph,oracular,sanctuary,taurian,python,xoanon,averter
+Bellona,Goddess of war,Roman,Europe,victrix,stator,genetrix,archeress,sibylla,asteria,mithridatic,somnus,togata,teopan
+Bacchus,God of wine,Roman,Europe,bacchantes,bacchic,bacchanalian,thyrsus,bacchant,nymph,bacchanal,evoe,wine,vine
+Ceres,Goddess of the harvest,Roman,Europe,dryad,husbandman,nymph,themis,unsown,rhea,goddess,herse,corn,naiad
+Cupid,God of love,Roman,Europe,nymph,psyche,zephyrus,lover,syrinx,lovesick,naiad,galatea,eros,huntress
+Diana,Goddess of the hunt,Roman,Europe,huntress,protectress,goddess,vestal,althea,patroness,nymph,shepherdess,pronuba,xoanon
+Honos,God of chivalry; honor; and military justice,Roman,Europe,pudicitia,notum,magnifice,classis,matris,vitium,obsequium,volet,operae,optime
+Janus,Two-headed god of beginnings and endings,Roman,Europe,flamen,saturnalia,pontifex,flaminica,caduceus,sandan,ophite,penates,palatine,aurelian
+Juno,The chief Goddess of the Roman pantheon; Goddess of marriage,Roman,Europe,nymph,thunderer,themis,herse,rhea,cestus,iris,nephele,somnus,goddess
+Jupiter,The chief god; God of the sky,Roman,Europe,thunderer,rhea,nymph,themis,heaven,heavens,somnus,nephele,god,planet
+Maia,The good Goddess; Goddess of spring,Roman,Europe,naiad,asteria,asterion,rhea,hemera,miny,themis,phoebe,zephyrus,pleuron
+Mars,God of war,Roman,Europe,planet,sagittarius,dugal,victrix,asteroid,zodiacal,thunderer,stator,star,huntress
+Mercury,The messenger of the Roman Gods,Roman,Europe,quicksilver,mercurial,mercuric,fulminate,biniodide,sulphide,orpiment,cinnabar,liquid,sulphuret
+Minerva,Goddess of wisdom and civilization,Roman,Europe,palladium,palladion,themis,cestus,iris,nymph,hector,ilium,camilla,thunderer
+Neptune,God of the sea,Roman,Europe,triton,nymph,thunderer,galatea,rhea,argo,dolphin,sea,calypso,nephele
+Nerio,Warrior goddess and personification of valor,Roman,Europe,flaminica,togata,cunctator,victrix,genetrix,orchamus,divus,ilia,vestalia,pleuron
+Nox,Goddess and personification of the night,Roman,Europe,culpa,plebe,tutela,canicule,clochette,cendre,nepote,caterva,indole,coquina
+Pluto,God of the underworld,Roman,Europe,underworld,infernal,somnus,nether,heaven,ravisher,ironhearted,gloomy,herse,chthonic
+Plutus,God of wealth,Roman,Europe,comedy,parabasis,tragedian,dithyramb,dramatist,playwright,agon,tragedy,monody,trag
+Portunus,God of keys; doors; and livestock,Roman,Europe,crista,asterion,stator,cunctator,pleuron,vog,,,,
+Proserpina,Queen of the underworld,Roman,Europe,herse,nymph,maiden,pomegranate,naiad,dryad,cockatrice,buttercup,oread,althea
+Tempestas,Goddess of storms and sudden weather,Roman,Europe,transire,superius,certis,habendum,solio,,,,,
+Terminus,God who protected boundary markers,Roman,Europe,date,boundary,ante,seaboard,universalia,dating,cedent,quern,toponym,watershed
+Trivia,Goddess of magick and three-way crossroads; equivalent to the Greek Hecate,Roman,Europe,numerology,pedantry,mathematics,baseball,soccer,anagrams,schoolboy,slang,melange,gastronomy
+Venus,Goddess of beauty,Roman,Europe,star,sagittarius,victrix,heliacal,goddess,cestus,planet,flytrap,genetrix,lunar
+Vesta,Goddess of the hearth,Roman,Europe,vestal,penates,vestalia,flaminica,flamen,oakwood,pontifex,sandan,pontifices,asherah
+Victoria,Personification of victory,Roman,Europe,nyanza,canada,aboriginal,montana,wellington,michigan,park,fresno,kensington,squatter
+Virtus,God of bravery and military strength,Roman,Europe,pietas,animi,recta,operae,vitium,manliness,optime,placet,vulgus,arete
+Vulcan,God of the forge,Roman,Europe,artificer,smithy,blacksmith,craftsman,nymph,sculptor,rhea,forge,brazen,thunderer
+Arduinna,Goddess of hunting; forests,Romano-Celtic,Europe,gilo,limma,saccus,reseda,,,,,,
+Sequana,Goddess of healing/health,Romano-Celtic,Europe,gazi,bister,towy,ribble,phyle,bullfeast,postament,asteria,xoanon,asterion
+Sirona,Goddess of healing/health,Romano-Celtic,Europe,reproachfully,deaconess,beseechingly,pityingly,timidly,anchorite,undine,althea,centurion,marceline
+Sulis,Goddess of healing/health; death,Romano-Celtic,Europe,regia,laconicum,thermae,tepidarium,bath,fortis,creta,supplicavit,litus,genetrix
+Perun,god of thunder and lightning; king of the gods,Slavic,Europe,thunderer,sandan,tundun,thunder,uller,tutelar,smithcraft,pluvial,shapeshifter,perjurous
+Haldi,God of War; Supreme God of the Urartian pantheon,Urartian,Europe,turmeric,nema,araroba,annatto,annat,zedoary,munt,licorice,colcothar,yava
+Anhur,God of War; Sky Bearer,Egyptian,Europe,penda,pungi,limma,,,,,,,
+Anubis,God of Embalming; Prosecutor of the Dead,Egyptian,Europe,amen,keb,seth,embalmer,ennead,scarab,jackal,ament,bes,cynocephalous
+Apep,The serpent deity of evil and darkness,Egyptian,Europe,seth,scorpion,ra,spitter,crocodile,serpent,hippopotamus,expeller,execration,antivenom
+Aten, the embodiment of the Sun's rays,Egyptian,Europe,amen,benben,titulary,uraeus,ennead,ramose,scarab,ra,pyramidion,neter
+Atum, a creator deity,Egyptian,Europe,ennead,ra,keb,begetter,paut,ogdoad,amen,seth,khu,creator
+Bast, Goddess of Cats,Egyptian,Europe,gula,ament,amen,neter,bes,scarab,asherah,kapa,maguey,khu
+Bes, God;Demon of Protection; Childbirth and Entertainment,Egyptian,Europe,ithyphallic,sistrum,neter,scarab,horned,ankh,statuette,modius,amen,khat
+Geb, God of the Earth,Egyptian,Europe,ennead,keb,nut,seth,paut,parter,ogdoad,begetter,amen,undersky
+Hapi,God of the Nile and Fertility,Egyptian,Europe,keb,cynocephalous,amen,khu,ogdoad,baboon,ament,khet,paut,behen
+Hathor, Goddess of Love and Music,Egyptian,Europe,goddess,amen,bast,scarab,benben,bes,ra,ament,gula,sistrum
+Horus,the falcon headed god; King of gods,Egyptian,Europe,seth,ennead,ra,keb,amen,khu,scarab,parter,ogdoad,bes
+Imhotep, God of wisdom; medicine and magic,Egyptian,Europe,coregent,mastaba,embalmer,ramose,nomarch,mohar,titulary,scribe,lector,amen
+Isis, Goddess of Magic; sister of Nephthys,Egyptian,Europe,goddess,seth,ra,mummy,cippus,amen,scarab,bes,ithyphallic,ament
+Khepry, the scarab beetle; the embodiment of the dawn,Egyptian,Europe,cynocephalous,mummied,septet,ogdoad,keb,ament,neb,uniter,ra,ankh
+Khnum, a creator deity,Egyptian,Europe,amen,benben,ennead,ogdoad,ra,ankh,bes,begetter,elephantine,scarab
+Khonsu, God of the Moon,Egyptian,Europe,expeller,benben,amen,punt,speos,elephantine,ra,adad,bes,paut
+Kuk,An uncreated god who personified the primordial darkness,Egyptian,Europe,rumal,thig,altun,soapberry,chay,thung,caracol,snying,zac,chob
+Mentu,God of war,Egyptian,Europe,keb,adad,neb,uniter,smiter,khet,behen,waterflood,neter,fanbearer
+Min, God of Male Fertility,Egyptian,Europe,lam,ast,kor,dah,zad,aln,alar,hak,rah,kitab
+Mont, god of war,Egyptian,Europe,blanc,cwm,etna,mount,nombril,massif,lierre,buisson,ponceau,barite
+Naunet, the primal waters,Egyptian,Europe,ogdoad,nun,nit,male,bes,khu,primeval,unconceived,feminine,female
+Neith, the great mother goddess; goddess of war,Egyptian,Europe,ennead,amen,ra,undersky,keb,ankh,parter,seth,scarab,ament
+Nephthys, mother of Anubis,Egyptian,Europe,keb,seth,amen,mummiform,spitter,ra,baboon,ankh,sistrum,ennead
+Nut, goddess of heaven and the sky,Egyptian,Europe,hazelnut,kukui,pecan,coconut,ennead,hickory,tamarind,womb,rind,beetle
+Osiris, God of death,Egyptian,Europe,ra,seth,ament,khu,keb,ennead,amen,deceased,resurrection,mummy
+Pakhet,Goddess of war,Egyptian,Europe,lioness,ament,speos,goatfish,ithyphallic,springbok,colossi,couchant,hippopotamus,cynocephalous
+Ptah, a creator deity,Egyptian,Europe,amen,ra,ennead,benben,paut,neter,keb,ament,fashioner,scarab
+Ra, the sun God,Egyptian,Europe,khu,neter,paut,amen,ogdoad,ament,ba,neb,khet,ea
+Satis,Deification of the floods of the Nile River and an early war; goddess of hunting and fertility,Egyptian,Europe,matris,operae,veri,cantus,tenent,stupe,inclusa,proprium,prius,volet
+Sobek, Crocodile God,Egyptian,Europe,ogdoad,seth,crocodile,ra,ibis,ennead,baboon,behen,keb,cynocephalous
+Set, God of Storms; possible father of Anubis,Egyptian,Europe,setting,put,laid,brought,cast,stand,fixed,bring,laying,went
+Sopdu,God of the scorching heat of the summer sun; associated with war,Egyptian,Europe,cynocephalous,mummied,ament,septet,keb,seth,ogdoad,parter,ennead,behen
+Shu," god of the wind and air""",Egyptian,Europe,ra,khu,keb,sheng,tien,shih,pien,ogdoad,yuan,thung
+Taweret,Goddess of childbirth and fertility,Egyptian,Europe,bes,ithyphallic,ankh,cynocephalous,goddess,statuette,mummiform,khat,cippus,asherah
+Tefnut, goddess of order; justice; time; Heaven and Hell and weather,Egyptian,Europe,ogdoad,keb,khu,nut,ra,ennead,scarab,bast,ankh,ament
+Thoth, god of the moon; drawing; writing; geometry; wisdom; medicine; music; astronomy; and magic,Egyptian,Europe,ra,ennead,seth,amen,keb,khu,ogdoad,paut,ament,scarab
+Wepwawet,Wolf-god of war and death who later became associated withAnubisand the afterlife,Egyptian,Europe,ament,neter,paut,bes,amen,opener,theologeion,keb,parter,nomarch
+Aja,goddess of commerce and money,African,Europe,catling,nymphaeum,boardman,tholos,rhyton,tapa,stamnos,cummer,,
+Ayao,goddess of the whirlwinds or cyclone,African,Europe,norite,yobi,,,,,,,,
+Meme,goddess of health and healing,African,Europe,supposer,formule,renvoi,allemande,assurer,chypre,bordure,cyclope,changement,justifier
+Ogun,god of Iron; Employment; Technology; and the Forest,African,Europe,smithcraft,tutelar,dess,juggernaut,personating,asherah,pernitrate,xoanon,bister,theriomorphic
+Oya,goddess of Winds; Storms; Tornados; Lighting; and the Marketplace,African,Europe,chichi,shita,yobi,arite,suwe,aru,kuruma,chikara,,
+Mazu,Patron goddess of seafarers,Chinese,East Asia,pelu,tanha,,,,,,,,
+Amaterasu,Goddess of the sun,Japanese,East Asia,mikado,shogun,imperial,shrine,shogunate,emperor,deity,uji,empress,augustness
+Cannon,Mahayana Buddhist Goddess of Compassion. Also known as Guan Yin.,Japanese,East Asia,artillery,gunpowder,gun,culverin,musket,musketry,matchlock,flintlock,bombard,shrapnel
+Futsu,God of war,Japanese,East Asia,unsheathing,socht,yashiro,toko,kashima,unsheathed,yagi,,,
+Hachiman,God of war,Japanese,East Asia,yashiro,kashima,matsuri,maru,nishiki,tachibana,shrine,bungo,iyo,daimio
+Inari,God of Foxes,Japanese,East Asia,yashiro,kashima,shrine,matsuri,jinja,mikado,sugi,godling,maki,deota
+Izanagi,First god,Japanese,East Asia,mikado,tane,heaven,ame,kashima,oki,heavenly,giantess,ancestress,augustness
+Izanami,Goddess of Death; Uncleanliness; and the Underworld. Also the first goddess,Japanese,East Asia,tane,augustness,grandchild,ancestress,kahu,heaven,demigoddess,keb,rhea,mythically
+Daikoku,God of Wealth; commerce; and trade,Japanese,East Asia,yashiro,nishiki,bungo,kashima,chirimen,shaku,shiko,maru,tengu,
+Ebisu,God of Fishers and Merchants,Japanese,East Asia,yashiro,kashima,nishiki,matsuri,jinja,maru,yagi,chirimen,bungo,sugi
+Benzaiten,Goddess of eloquence; music; art; and beauty,Japanese,East Asia,esoterism,stupa,lohan,shrine,bodhisattva,nirmanakaya,yashiro,bodhi,,
+Bishamonten,God of Warriors,Japanese,East Asia,nishiki,dairi,imperially,yagi,fusuma,backflap,yashiro,,,
+Hotei,God of Abundance and Good Health,Japanese,East Asia,nishiki,wakon,,,,,,,,
+Susanoo,God of Storms,Japanese,East Asia,augustness,ame,mikado,tenson,tachibana,shogun,oki,toko,maki,yashiro
+Tengu,Minor deities (kami) of Mountains,Japanese,East Asia,handcart,dragon,bodhisattva,demon,demoness,dairi,pagoda,goblin,mikado,kashima
+Tsukiyomi,God of the Moon,Japanese,East Asia,yashiro,kashima,tachibana,mikado,,,,,,
+Beg,God of war,Tibetan,East Asia,entreat,beseech,begging,ask,please,implore,pray,crave,supplicate,imploring
+Brahma,God of creation,Hindu,West Asia,siva,undecaying,creator,purusha,rishi,increate,bhagavat,uncreated,atman,universe
+Dyaus,God of heaven,Hindu,West Asia,thunderer,personification,appellative,fulmine,tundun,epithet,etymologically,mythology,loanword,asterism
+Ganesha,God of beginnings and remover of obstacles. A god with an elephant head (his father Shiva cut off his human head),Hindu,West Asia,puja,kamala,devata,amma,tulasi,sanctum,tulsi,aniconic,pandal,nandi
+Hanuman,A muscular monkey god; the son of the wind; a character in the Ramayana who helped Rama save Sita,Hindu,West Asia,monkey,rakshasa,vali,vimana,langur,vinata,daitya,demoness,tara,siva
+Indra,God of war,Hindu,West Asia,daitya,vasu,devaloka,soma,rishi,bali,rakshasa,deva,wielder,vinata
+Kali,Goddess of death and time,Hindu,West Asia,demoness,goddess,shakti,siva,kamala,grama,devata,puja,dess,demonic
+Karttikeya,God of war,Hindu,West Asia,vinata,siva,demoness,amba,lamba,seizer,vasu,sundari,daitya,nandi
+Lakshmi,Goddess of wealth and fortune; a consort of Vishnu,Hindu,West Asia,kamala,goddess,devata,grama,chowk,puja,amma,brahmachari,amba,shakti
+Mariamman,Goddess of rain,Hindu,West Asia,grama,devata,teopan,reconsecration,reddy,kamala,taluk,aniconic,chandi,peripteral
+Maruts,Storm gods,Hindu,West Asia,boundlessly,devaloka,daitya,soma,mighty,heaven,increaser,kurus,wielder,blazing
+Parvati,Goddess of fertility; love; beauty; and children. A Mother Goddess,Hindu,West Asia,siva,goddess,amba,shakti,devotee,demoness,ganga,kamala,bhava,dess
+Saranyu,Goddess of the clouds,Hindu,West Asia,aurora,hemera,theriomorphic,creatrix,nephele,personification,echidna,phoebe,fulmine,sundari
+Saraswati,Goddess of learning; music; and art. Consort of Brahma,Hindu,West Asia,swami,brahmachari,vidya,pandita,kashi,dayal,amrita,maha,guru,kamala
+Shiva,Several of his avatars are gods of avenging and destroying,Hindu,West Asia,siva,linga,shakti,goddess,devotee,nandi,kali,guru,ganga,demoness
+Vayu,God of the wind,Hindu,West Asia,vinata,vasu,daitya,devaloka,deva,impeller,vimana,wind,vajra,lamba
+Vishnu,God of protection and preservation; several of his avatars are associated with fighting and vanquishing evilKalki - The tenth avatar of Vishnu to end the Kali YugaKrishna - A well-known avatar of Vishnu who preserves the force of the universeKurma - An avatar of Vishnu who appeared as a turtleMatsya - An avatar of Vishnu who appeared as a fishRama - An avatar of Vishnu; known from the Ramayana; a prince who saved his wife Sita from enemies,Hindu,West Asia,siva,linga,bhagavat,purana,daitya,deva,purusha,puranic,undeteriorating,deity
+Kalki,The tenth avatar of Vishnu to end the Kali Yuga,Hindu,West Asia,incarnation,tirthankara,kali,daitya,sankha,pandita,,,,
+Krishna,A well-known avatar of Vishnu who preserves the force of the universe,Hindu,West Asia,cowherd,devotee,bhakti,bhagavat,guru,siva,devotional,bhakta,jiva,samba
+Kurma,An avatar of Vishnu who appeared as a turtle,Hindu,West Asia,sankha,purana,ruru,samhita,khanda,linga,,,,
+Matsya,An avatar of Vishnu who appeared as a fish,Hindu,West Asia,vasu,sankha,daitya,vinata,samba,baka,kurus,ruru,,
+Rama,An avatar of Vishnu; known from the Ramayana; a prince who saved his wife Sita from enemies,Hindu,West Asia,rakshasa,vali,monkey,vimana,rishi,dharma,siva,scorcher,daitya,devaloka
+Yama,A wrathful god said to judge the dead and preside over the Narakas and the cycle of the afterlife (samsara),Hindu,West Asia,momo,dharma,deva,kaha,ender,daitya,danda,vali,loka,wielder
+Mitra,The second-highest god in Zoroastrianism. He is the Zoroastrian god of contracts and oaths. He is one of the three judges at the bridge of souls.,Persian,West Asia,vasu,deb,bandhu,brahmachari,telang,deva,amrita,anjan,gotra,bhat
+Adad,God of storms (Assyrian),Mesopotamian,West Asia,ashur,gula,patesi,dimmer,nintu,bel,antu,niffer,baal,ziggurat
+Anshar,father of heaven,Mesopotamian,West Asia,ea,adad,keb,ashur,paut,creator,god,utu,patesi,heaven
+Anu,the god of heaven (Mesopotamian),Mesopotamian,West Asia,adad,ea,ashur,bel,gula,patesi,nintu,kish,keb,ra
+Apsu,the ruler of gods and underworld oceans,Mesopotamian,West Asia,ea,nintu,primordial,adad,patesi,primeval,bel,creatrix,gula,keb
+Ashtart,Goddess of war (Babylonian),Mesopotamian,West Asia,asherah,gula,sandan,postament,decastyle,ophite,ashur,creatress,genetrix,adad
+Ashur,God of war and national god of the Assyrians (Assyrian),Mesopotamian,West Asia,adad,patesi,kish,niffer,ziggurat,sandan,baal,gula,ur,asherah
+Damkina,Earth mother goddess,Mesopotamian,West Asia,gula,ea,creatrix,nintu,adad,creatress,ancestress,consort,ament,arad
+Enki,God of Creation; Water; Fertility; Black Arts; and Mischief. (Babylonian),Mesopotamian,West Asia,nintu,utu,ea,gish,patesi,hierodule,adad,creator,unilingual,creatrix
+Enlil,god of weather and storms (Mesopotamian),Mesopotamian,West Asia,utu,adad,nintu,patesi,bel,ashur,ea,kish,gula,hierodule
+Ereshkigal,Goddess of the Underworld,Mesopotamian,West Asia,gula,nintu,creatress,adad,hierodule,underworld,ashur,asherah,creatrix,amelu
+Erra,An Akkadian plague god; also the god of mayhem and pestilence who is responsible for periods of political confusion (Akkadian/Babylonian),Mesopotamian,West Asia,nintu,hymnic,tylus,epyllion,epic,telegony,phasma,musico,octateuch,finkel
+Ninurta,god of war (Babylonian),Mesopotamian,West Asia,utu,adad,nintu,patesi,unilingual,ashur,ea,bel,thunderbird,neckstock
+Inanna,Goddess associated with love; beauty; sex; desire; fertility; war; justice; and political power (Mesopotamian/Sumerian),Mesopotamian,West Asia,utu,hierodule,nintu,sheepfold,gula,adad,gish,patesi,goddess,ur
+Ishtar,goddess of love (Assyrian/Akkadian/Babylonian),Mesopotamian,West Asia,goddess,ashur,gula,adad,bel,ziggurat,nintu,baal,asherah,creatrix
+Kingu,husband of Tiamat,Mesopotamian,West Asia,nintu,gula,patesi,ea,ashur,keb,adad,bel,utu,daitya
+Kishar,father of earth,Mesopotamian,West Asia,creatrix,keb,nintu,paut,hermaphroditic,bisexual,codical,adad,catfaced,demiurge
+Marduk,national god of the Babylonians; god of water; vegetation; judgement; and magick (Babylonian),Mesopotamian,West Asia,adad,ashur,bel,baal,nintu,patesi,ea,god,tablet,gula
+Mummu,god of mists,Mesopotamian,West Asia,ea,nintu,adad,creatrix,chaos,keb,begat,patesi,abyss,gula
+Nabu,god of the scribal arts,Mesopotamian,West Asia,adad,bel,asherah,gula,ashur,baal,anion,nintu,ziggurat,ahura
+Nammu,No description available,Mesopotamian,West Asia,nintu,adad,creatress,,,,,,,
+Namtar,A chthonic minor deity; god of death; and minister and messenger of An; Ereshkigal; and Nergal,Mesopotamian,West Asia,adad,gatekeeper,nintu,lokapala,utu,exorcist,hierodule,ashur,dorje,ea
+Nanna,Moon god,Mesopotamian,West Asia,utu,balder,sheepfold,dimmer,adad,uller,hierodule,giantess,dags,patesi
+Nergal,Ereshkigal's husband and Lord of the Underworld (Babylonian),Mesopotamian,West Asia,adad,ashur,bel,nintu,utu,patesi,gula,baal,ea,neckstock
+Ninhursag,No description available,Mesopotamian,West Asia,nintu,limma,latitant,conjugium,,,,,,
+Ninlil,Goddess of air (Mesopotamian),Mesopotamian,West Asia,nintu,gula,hierodule,utu,adad,goddess,creatrix,consort,gish,patesi
+Nintu,mother of all gods,Mesopotamian,West Asia,creatress,creatrix,gula,adad,unilingual,ea,utu,niffer,,
+Pap,God of war (Akkadian/Babylonian),Mesopotamian,West Asia,sallier,papyrus,crum,recto,stricker,ostracon,cad,papyri,ug,oxy
+Shamash,god of the sun and of justice,Mesopotamian,West Asia,adad,ashur,utu,patesi,bel,nintu,gula,ea,tablet,god
+Shala,Goddess of war and grain (Akkadian/Babylonian),Mesopotamian,West Asia,coronated,,,,,,,,,
+Shara,Minor god of war (Sumerian),Mesopotamian,West Asia,muggins,quickborn,atabeg,akala,khutbah,tartarum,,,,
+Tawhirimatea,God of storms (Maori),Mesopotamian,West Asia,cyclonic,thunderer,stormwind,hurricane,vog,zephyrus,soughing,tane,uller,storm
+Tiamat,dragon goddess of saltwater (Babylonian),Mesopotamian,West Asia,monster,dragon,ea,serpent,demon,chaos,crocodile,avenger,seth,goatfish
+El,The west-semitic king of the gods,Semitic,West Asia,oloroso,tercer,quemado,blanco,excelente,primero,hoy,asiento,arriba,cuya
+Baal,His name means lord,Semitic,West Asia,sandan,asherah,bel,deity,god,ashur,adad,bethel,ammonite,gula
+Yamm,God of the sea; called Yawa in other areas; being the equivalent of the jewish god Yahweh,Semitic,West Asia,erythrean,baal,sargasso,creatress,pluvial,asherah,arad,triton,shoreless,ea
+Mot,God of death and the underworld,Semitic,West Asia,solen,steg,gud,stenar,sinnet,inconnu,nid,,,
+Asherah,One of two wives of El,Semitic,West Asia,baal,ophite,creatress,marmelos,sandan,tutelar,bethel,gula,ashur,benben
+Astarte,No description available,Semitic,West Asia,baal,asherah,gula,sandan,goddess,ashur,lamia,tyre,ophite,tauric
+Anat,One of two wives of El; goddess of love and war,Semitic,West Asia,gula,creatrix,creatress,nintu,asherah,ithyphallic,baal,adad,ament,seth
+Dagon,No description available,Semitic,West Asia,baal,ashur,asherah,ophite,goatfish,sandan,adad,bethel,bel,gula
+Moloch,His name means king,Semitic,West Asia,baal,sandan,piacular,asherah,ophite,heathen,theanthropic,sacrifice,immolate,idol
+Attis,No description available,Unknown,Other,hierogamy,saturnalia,flamen,orgiastic,taurobolium,cult,flaminica,sandan,ithyphallic,resurrection
+Cybele,No description available,Unknown,Other,rhea,tauric,hierogamy,goddess,bacchic,orgiastic,bacchant,bacchantes,lamia,priestess
+El,Gabal,Unknown,Other,oloroso,tercer,quemado,blanco,excelente,primero,hoy,asiento,arriba,cuya
+Isis,No description available,Unknown,Other,goddess,seth,ra,mummy,cippus,amen,scarab,bes,ithyphallic,ament
+Mithras,No description available,Unknown,Other,taurobolium,ithyphallic,aion,bacchic,lectisternium,cista,baal,solstice,ophite,thiasos
+Fuxi,No description available.,Chinese,East Asia,literatus,tangka,yus,yis,fei,guan,zither,sheng,branner,thung
+Goddess,No description available.,Chinese,East Asia,deity,dess,divinity,protectress,god,siva,consort,creatrix,fertility,godling
+Gesar,No description available.,Chinese,East Asia,ling,dorje,tib,bodhisattva,tibet,terma,tengu,vajra,semidivine,sutra
+Guanyin,No description available.,Chinese,East Asia,tangka,thung,snying,lohan,,,,,,
+Gun,No description available.,Chinese,East Asia,rifle,musket,pistol,revolver,shotgun,carbine,cartridge,matchlock,flintlock,cannon
+Houji,No description available.,Chinese,East Asia,,,,,,,,,,
+Cowherd,No description available.,Chinese,East Asia,samba,calves,nubile,prepubescent,herdsman,herding,shepherd,daitya,lovesick,lovely
+Tangun,No description available.,Chinese,East Asia,hangul,koala,shilla,biracial,daimio,maki,nisei,robot,eponymic,tangka
+Shun,No description available.,Chinese,East Asia,abhor,despise,beware,loathe,unblest,spurn,impious,gainst,eschew,deem
+Shennong,No description available.,Chinese,East Asia,thung,tangka,teng,guan,pien,jing,mang,meng,sageness,dong
+Yao,No description available.,Chinese,East Asia,kuan,shih,ming,tang,tien,pien,chih,cheng,hao,guan
