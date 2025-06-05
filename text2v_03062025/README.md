@@ -1,7 +1,10 @@
 For 2_SOM_l2_moreepoch_30x30.ipynb:
 
 You only need to run the cells inside the red rectangles!
-<img width="938" alt="image" src="https://github.com/user-attachments/assets/279f08e8-681b-46c6-a731-e43e98244d8e" />
+
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/5c04bece-ff30-4dad-92ea-322d2137ca75" />
+
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/6cc7dba3-a55d-4cdb-863d-e75ba6e2b967" />
 
 
 The link for the needed file in this notebook which is too large to upload:
