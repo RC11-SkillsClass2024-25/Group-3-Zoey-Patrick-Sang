@@ -21,5 +21,5 @@ https://1drv.ms/f/c/ee489961b19c2307/EjWXYvfE8ghAlvLRTJc0lPMBdRIag73wFqTw8ahAgqb
 
 <img width="796" alt="image" src="https://github.com/user-attachments/assets/0595d3b0-da2b-416e-9cd8-3d240496c342" />
 
+![acti_allgods](https://github.com/user-attachments/assets/9d748dbd-6d7b-4190-8906-0e8fd9316317)
 
-![acti_allgods](https://github.com/user-attachments/assets/29e4d124-aa4d-4613-8761-5e21cf58e856)
