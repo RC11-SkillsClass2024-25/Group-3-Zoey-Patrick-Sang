@@ -12,7 +12,7 @@ https://1drv.ms/u/c/ee489961b19c2307/EXm7UQswwtJEhdYFbMJfp40BRrsjCcLdp7jJAyzgJwf
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/6cc7dba3-a55d-4cdb-863d-e75ba6e2b967" />
 
 
-The link for the needed file in this notebook which is too large to upload:
+The link for the needed file for this whole notebook which is too large to upload:
 
 https://1drv.ms/u/c/ee489961b19c2307/Ea5YC0zv5_hLp71F2NVoMEABkm1lYUa0IvMjuPtEG9Lcpw?e=IOh9RY
 
