@@ -13,3 +13,8 @@ https://1drv.ms/u/c/ee489961b19c2307/Ea5YC0zv5_hLp71F2NVoMEABkm1lYUa0IvMjuPtEG9L
 
 The link address of all activation maps of each god:
 https://1drv.ms/f/c/ee489961b19c2307/EjWXYvfE8ghAlvLRTJc0lPMBdRIag73wFqTw8ahAgqbbbQ?e=zEScGW
+
+<img width="796" alt="image" src="https://github.com/user-attachments/assets/0595d3b0-da2b-416e-9cd8-3d240496c342" />
+
+
+![acti_allgods](https://github.com/user-attachments/assets/29e4d124-aa4d-4613-8761-5e21cf58e856)
