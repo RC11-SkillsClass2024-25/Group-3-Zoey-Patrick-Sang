@@ -2,7 +2,7 @@ For 2_SOM_l2_moreepoch_30x30.ipynb:
 
 You only need to run the cells inside the red rectangles!
 
-<img width="931" alt="image" src="https://github.com/user-attachments/assets/5c04bece-ff30-4dad-92ea-322d2137ca75" />
+<img width="931" alt="Screenshot 2025-06-05 020822" src="https://github.com/user-attachments/assets/458532c8-5141-4f1b-b89e-ca1905269d83" />
 
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/6cc7dba3-a55d-4cdb-863d-e75ba6e2b967" />
 
