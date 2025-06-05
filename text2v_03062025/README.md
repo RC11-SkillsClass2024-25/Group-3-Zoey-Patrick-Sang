@@ -2,7 +2,8 @@ For 2_SOM_l2_moreepoch_30x30.ipynb:
 
 You only need to run the cells inside the red rectangles!
 
-(Or you don't run the cells in the second rectangle, but put the files from this link to ./refers)
+(Or you don't run the cells in the second rectangle, but put the files from this link to "./refers")
+
 The link of this file:
 https://1drv.ms/u/c/ee489961b19c2307/EXm7UQswwtJEhdYFbMJfp40BRrsjCcLdp7jJAyzgJwf1qw?e=riMcaT
 
